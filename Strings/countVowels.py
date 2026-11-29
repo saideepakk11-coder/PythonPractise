@@ -1,16 +1,9 @@
-ch = input("Enter a string: ")
+text = input("Enter a String: ")
 
-chh = ch.upper()
 count = 0
 
-while ch == "":
-    num = ch % 10
-    if ('A' or 'E'or 'I'or 'O' or 'U') == num:
+for i in text:
+    if i in "aeiouAEIOU":
         count +=1
 
-
-# if ('A' or 'E'or 'I'or 'O' or 'U') in chh:
-#     count +=1
-    
-print("Total Vowels in the String: ",count)
-    
+print("Number of vowels: ",count)

@@ -1,3 +1,4 @@
-ch = input("Enter a String: ")
+text = input("Enter a String: ")
 
-print("Length of the String: ",len(ch))
+
+print("Total Characters in a String: ",len(text))
