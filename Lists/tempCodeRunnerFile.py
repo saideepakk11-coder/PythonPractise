@@ -1,0 +1,1 @@
+print(f"The Maximum difference is {largest - smallest}")
