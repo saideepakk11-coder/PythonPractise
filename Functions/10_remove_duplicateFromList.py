@@ -4,8 +4,8 @@ def remove_duplicate(list2):
     
     # Method - 2
     original = []
-    for i in range(len(list2+1)) and i not in original:
-        if  < 2:
+    for i in list2:
+        if i not in original:
             original.append(i)
     return original
             
