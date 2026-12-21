@@ -1,0 +1,11 @@
+[
+    {
+        "student_id": "ST101",
+        "name": "Sai Deepak",
+        "age": 20,
+        "department": "CSE",
+        "year": 3,
+        "email": "sai@gmail.com",
+        "marks": 82
+    }
+]
