@@ -1,8 +1,6 @@
 import student_operation
 
 def main():
-    
-    
     while True:
         try:
         
